@@ -3,9 +3,11 @@ package josuear.recursoshumanos.service;
 import josuear.recursoshumanos.model.Empleado;
 import josuear.recursoshumanos.repository.EmpleadoRepositorio;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+@Service
 public class EmpleadoServicio implements IEmpleadoServicio {
 
     @Autowired
